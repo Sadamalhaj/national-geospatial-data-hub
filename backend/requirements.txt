@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+geoalchemy2
+python-multipart
+pydantic
+alembic
+celery[redis]
+redis
+httpx
+python-dotenv
+rasterio
+gdal
+pystac
+shapely
+pyproj
